@@ -6,7 +6,7 @@ DriverPass Project:
 
 **What did you do particularly well?** The translation of client operational challenges into structured functional and nonfunctional requirements was executed thoroughly, alongside establishing clean relational links and role-based access control across the UML architecture diagrams.  
 
-**If you could choose one part of your work on these documents to revise, what would you pick?** How would you improve it? The handling of offline synchronization constraints could be expanded; rather than purely restricting modifications to active online states, introducing a local caching mechanism with conflict-resolution protocols would make the system more resilient to intermittent connection drops.
+**If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?** The handling of offline synchronization constraints could be expanded; rather than purely restricting modifications to active online states, introducing a local caching mechanism with conflict-resolution protocols would make the system more resilient to intermittent connection drops.
 
 **How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?** User needs gathered from interview transcripts were mapped directly into distinct actor roles (Customer, Secretary, Driver, IT Officer, Owner) and specific functional capabilities, such as automated reservation logging and role-restricted interfaces. Considering user needs is vital to ensure the final software actually resolves operational bottlenecks, provides intuitive navigation, and supports the specific workflows of each stakeholder. 
 
